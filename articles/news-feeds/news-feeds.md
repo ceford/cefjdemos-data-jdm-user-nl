@@ -39,14 +39,15 @@ De RSS-feed kan niet verborgen worden op een homepage met uitgelichte artikelen 
 
 Er is een kernmodule die je kunt plaatsen op Uitgelichte of Categorie Blogpagina's om een sindicatie-link te bieden. Vul de velden in het Module-tabblad in. De meeste hebben geschikte standaardinstellingen. Als het Label-veld leeg wordt gelaten, is het standaard Engelstalige label *Feed Entries*. Selecteer in het tabblad *Menu Toewijzing* **Op alle pagina's**. De module zal alleen verschijnen op Uitgelichte en Categorie Blogpagina's.
 
-![Gegevensinvoer syndicatief feeds](../../../en/images/news-feeds/news-feeds/02-news-syndication-feeds-form.png)
+![Gegevensinvoer syndicatief feeds](../../../nl/images/news-feeds/news-feeds/02-news-syndication-feeds-form.png)
 
 Vergeet niet de module aan een *Positie* toe te wijzen en deze *Gepubliceerd* te maken.
 
 In de weergave van de sitepagina toont de module een link. Deze is niet bedoeld om op te klikken, tenzij je een lokale Nieuwslezer hebt geconfigureerd. De link moet worden gekopieerd voor gebruik in een Nieuwslezer op een andere site of Nieuwslezer-applicatie.
 
-![Weergave syndicatief feeds](../../../en/images/news-feeds/news-feeds/03-news-syndication-feeds-display.png)
+![Weergave syndicatief feeds](../../../nl/images/news-feeds/news-feeds/03-news-syndication-feeds-display.png)
 
 Merk op dat de link betrekking heeft op de items op die pagina. Dus als je site meerdere categorie blogpagina's heeft, zal je verschillende RSS-feeds hebben.
+
 *Vertaald door openai.com*
 
