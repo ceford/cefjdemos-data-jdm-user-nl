@@ -97,4 +97,3 @@ Zodra de overschrijving is gemaakt, kunt u de indeling en stijlen van uw e-mails
 | Gebruikers: Nieuwe Gebruiker | Gebruiker - Joomla! | Verzonden naar een nieuwe gebruiker wanneer deze in de backend is aangemaakt. |
 
 *Vertaald door openai.com*
-
